@@ -1,0 +1,96 @@
+[{"stream_name":"stderr","time":5.859673297,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.859712515,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":6.655660714,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.655692464,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.655696113,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.655698824,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.22564938,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.225676598,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.225682192,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.225686739,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.064868901,"data":"2.11.0+cu130 2 GPUs\n"}
+,{"stream_name":"stdout","time":13.424716568000001,"data":"/kaggle/input/datasets/desaiaarjav/mambavision-sp-src /kaggle/input/datasets/tusonggao/imagenet-validation-dataset/imagenet_validation ['ablate.py', 'data.py', 'eval.py', 'filters.py', 'ssm_analysis.py', 'ssm_ref.py', 'ssm_report.py']\n"}
+,{"stream_name":"stdout","time":17.808449575,"data":"Successfully installed einops-0.8.1 tensorboardX-2.6.5 timm-1.0.15\r\n"}
+,{"stream_name":"stdout","time":19.020175481,"data":"Successfully installed mambavision-1.2.0\r\n"}
+,{"stream_name":"stdout","time":19.2201795,"data":"pure-PyTorch reference scan\n"}
+,{"stream_name":"stderr","time":27.077875948,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":27.077918818,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":27.077924287,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":27.077928963,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":27.07793307,"data":"\n"}
+,{"stream_name":"stderr","time":27.077936877,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":27.077941892,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":27.077945322,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":27.077948792,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":28.427398567,"data":"\r  0%|          | 0.00/364M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":28.528321388,"data":"\r  0%|          | 0.00/364M [00:00\u003c?, ?B/s]\r  5%|▍         | 18.0M/364M [00:00\u003c00:01, 188MB/s]\n"}
+,{"stream_name":"stderr","time":28.634786318,"data":"\r  5%|▍         | 18.0M/364M [00:00\u003c00:01, 188MB/s]\r 10%|▉         | 36.0M/364M [00:00\u003c00:01, 182MB/s]\n"}
+,{"stream_name":"stderr","time":28.738109563,"data":"\r 10%|▉         | 36.0M/364M [00:00\u003c00:01, 182MB/s]\r 15%|█▍        | 53.4M/364M [00:00\u003c00:01, 179MB/s]\n"}
+,{"stream_name":"stderr","time":28.845225938,"data":"\r 15%|█▍        | 53.4M/364M [00:00\u003c00:01, 179MB/s]\r 19%|█▉        | 70.5M/364M [00:00\u003c00:01, 175MB/s]\n"}
+,{"stream_name":"stderr","time":28.945549767,"data":"\r 19%|█▉        | 70.5M/364M [00:00\u003c00:01, 175MB/s]\r 24%|██▍       | 87.2M/364M [00:00\u003c00:01, 175MB/s]\n"}
+,{"stream_name":"stderr","time":29.04858006,"data":"\r 24%|██▍       | 87.2M/364M [00:00\u003c00:01, 175MB/s]\r 29%|██▊       | 104M/364M [00:00\u003c00:01, 173MB/s] \n"}
+,{"stream_name":"stderr","time":29.149236732,"data":"\r 29%|██▊       | 104M/364M [00:00\u003c00:01, 173MB/s] \r 33%|███▎      | 121M/364M [00:00\u003c00:01, 176MB/s]\n"}
+,{"stream_name":"stderr","time":29.253735212,"data":"\r 33%|███▎      | 121M/364M [00:00\u003c00:01, 176MB/s]\r 38%|███▊      | 138M/364M [00:00\u003c00:01, 174MB/s]\n"}
+,{"stream_name":"stderr","time":29.527641007,"data":"\r 38%|███▊      | 138M/364M [00:00\u003c00:01, 174MB/s]\r 43%|████▎     | 155M/364M [00:01\u003c00:01, 113MB/s]\n"}
+,{"stream_name":"stderr","time":29.627925059,"data":"\r 43%|████▎     | 155M/364M [00:01\u003c00:01, 113MB/s]\r 47%|████▋     | 172M/364M [00:01\u003c00:01, 128MB/s]\n"}
+,{"stream_name":"stderr","time":29.727842715,"data":"\r 47%|████▋     | 172M/364M [00:01\u003c00:01, 128MB/s]\r 52%|█████▏    | 190M/364M [00:01\u003c00:01, 143MB/s]\n"}
+,{"stream_name":"stderr","time":29.828387402,"data":"\r 52%|█████▏    | 190M/364M [00:01\u003c00:01, 143MB/s]\r 57%|█████▋    | 207M/364M [00:01\u003c00:01, 151MB/s]\n"}
+,{"stream_name":"stderr","time":29.929376068,"data":"\r 57%|█████▋    | 207M/364M [00:01\u003c00:01, 151MB/s]\r 61%|██████▏   | 224M/364M [00:01\u003c00:00, 158MB/s]\n"}
+,{"stream_name":"stderr","time":30.030309775,"data":"\r 61%|██████▏   | 224M/364M [00:01\u003c00:00, 158MB/s]\r 66%|██████▌   | 241M/364M [00:01\u003c00:00, 164MB/s]\n"}
+,{"stream_name":"stderr","time":30.13040768,"data":"\r 66%|██████▌   | 241M/364M [00:01\u003c00:00, 164MB/s]\r 71%|███████   | 259M/364M [00:01\u003c00:00, 170MB/s]\n"}
+,{"stream_name":"stderr","time":30.231243674,"data":"\r 71%|███████   | 259M/364M [00:01\u003c00:00, 170MB/s]\r 76%|███████▌  | 276M/364M [00:01\u003c00:00, 174MB/s]\n"}
+,{"stream_name":"stderr","time":30.333684063,"data":"\r 76%|███████▌  | 276M/364M [00:01\u003c00:00, 174MB/s]\r 81%|████████  | 293M/364M [00:01\u003c00:00, 174MB/s]\n"}
+,{"stream_name":"stderr","time":30.437964961,"data":"\r 81%|████████  | 293M/364M [00:01\u003c00:00, 174MB/s]\r 85%|████████▌ | 310M/364M [00:02\u003c00:00, 173MB/s]\n"}
+,{"stream_name":"stderr","time":30.547464135,"data":"\r 85%|████████▌ | 310M/364M [00:02\u003c00:00, 173MB/s]\r 90%|████████▉ | 327M/364M [00:02\u003c00:00, 169MB/s]\n"}
+,{"stream_name":"stderr","time":30.705066824,"data":"\r 90%|████████▉ | 327M/364M [00:02\u003c00:00, 169MB/s]\r 94%|█████████▍| 344M/364M [00:02\u003c00:00, 146MB/s]\n"}
+,{"stream_name":"stderr","time":30.915409072,"data":"\r 94%|█████████▍| 344M/364M [00:02\u003c00:00, 146MB/s]\r 98%|█████████▊| 358M/364M [00:02\u003c00:00, 115MB/s]\n"}
+,{"stream_name":"stderr","time":30.95001599,"data":"\r 98%|█████████▊| 358M/364M [00:02\u003c00:00, 115MB/s]\r100%|██████████| 364M/364M [00:02\u003c00:00, 151MB/s]\n"}
+,{"stream_name":"stderr","time":31.115104159,"data":"\r100%|██████████| 364M/364M [00:02\u003c00:00, 151MB/s]\n"}
+,{"stream_name":"stderr","time":31.115141057,"data":"\n"}
+,{"stream_name":"stderr","time":31.115147604,"data":"\n"}
+,{"stream_name":"stdout","time":121.56687291,"data":"[  1.5 min] [0, 0] rows\n"}
+,{"stream_name":"stdout","time":211.56829643,"data":"[  3.0 min] [-1, -1] rows\n"}
+,{"stream_name":"stdout","time":301.571467231,"data":"[  4.5 min] [4, 4] rows\n"}
+,{"stream_name":"stdout","time":391.572327266,"data":"[  6.0 min] [9, 8] rows\n"}
+,{"stream_name":"stdout","time":481.572787719,"data":"[  7.5 min] [13, 12] rows\n"}
+,{"stream_name":"stdout","time":571.372887795,"data":"[  9.0 min] [16, 16] rows\n"}
+,{"stream_name":"stdout","time":571.372922563,"data":"exit codes [0, 0]\n"}
+,{"stream_name":"stdout","time":571.372931961,"data":"100%|██████████| 40/40 [00:19\u003c00:00,  2.59it/s]\n"}
+,{"stream_name":"stdout","time":571.372936447,"data":"                                               \n"}
+,{"stream_name":"stdout","time":571.372939732,"data":"{'variant': 'S3.2', 'condition': 'noise0.25-0.5', 'n': 5000, 'top1': 61.72, 'ci95': 1.347, 'seconds': 19.9}\n"}
+,{"stream_name":"stdout","time":571.372943185,"data":"\n"}
+,{"stream_name":"stdout","time":571.372946251,"data":"100%|██████████| 40/40 [00:21\u003c00:00,  2.37it/s]\n"}
+,{"stream_name":"stdout","time":571.372949605,"data":"                                               \n"}
+,{"stream_name":"stdout","time":571.372952844,"data":"{'variant': 'all', 'condition': 'noise0.25-0.5', 'n': 5000, 'top1': 43.46, 'ci95': 1.374, 'seconds': 21.5}\n"}
+,{"stream_name":"stdout","time":571.372956041,"data":"\n"}
+,{"stream_name":"stdout","time":572.275313294,"data":"condition  clean  lowpass0.2  highpass0.1  noise0.25-0.5\n"}
+,{"stream_name":"stdout","time":572.27533988,"data":"variant                                                 \n"}
+,{"stream_name":"stdout","time":572.275366957,"data":"none       81.94       43.22        54.22          62.34\n"}
+,{"stream_name":"stdout","time":572.275373507,"data":"S3.0       81.82       41.74        53.24          60.84\n"}
+,{"stream_name":"stdout","time":572.27537794,"data":"S3.1       81.76       42.52        54.34          60.52\n"}
+,{"stream_name":"stdout","time":572.275382238,"data":"S3.2       81.84       42.18        53.60          61.72\n"}
+,{"stream_name":"stdout","time":572.275386567,"data":"S3.3       81.56       42.82        53.96          61.08\n"}
+,{"stream_name":"stdout","time":572.275390824,"data":"S4.0       81.52       42.92        53.28          62.44\n"}
+,{"stream_name":"stdout","time":572.275395041,"data":"S4.1       81.64       43.02        53.94          62.32\n"}
+,{"stream_name":"stdout","time":572.275399288,"data":"all        78.80       29.96        40.26          43.46\n"}
+,{"stream_name":"stdout","time":572.275404013,"data":"\n"}
+,{"stream_name":"stdout","time":572.275408374,"data":"drop vs unablated (points):\n"}
+,{"stream_name":"stdout","time":572.275413014,"data":"condition  clean  lowpass0.2  highpass0.1  noise0.25-0.5\n"}
+,{"stream_name":"stdout","time":572.275429429,"data":"variant                                                 \n"}
+,{"stream_name":"stdout","time":572.275433787,"data":"none        0.00        0.00         0.00           0.00\n"}
+,{"stream_name":"stdout","time":572.275437164,"data":"S3.0       -0.12       -1.48        -0.98          -1.50\n"}
+,{"stream_name":"stdout","time":572.275440453,"data":"S3.1       -0.18       -0.70         0.12          -1.82\n"}
+,{"stream_name":"stdout","time":572.275444204,"data":"S3.2       -0.10       -1.04        -0.62          -0.62\n"}
+,{"stream_name":"stdout","time":572.275447555,"data":"S3.3       -0.38       -0.40        -0.26          -1.26\n"}
+,{"stream_name":"stdout","time":572.275450935,"data":"S4.0       -0.42       -0.30        -0.94           0.10\n"}
+,{"stream_name":"stdout","time":572.275454313,"data":"S4.1       -0.30       -0.20        -0.28          -0.02\n"}
+,{"stream_name":"stdout","time":572.275457754,"data":"all        -3.14      -13.26       -13.96         -18.88\n"}
+,{"stream_name":"stderr","time":575.890348164,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":575.890390622,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":576.031338778,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":576.031390495,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":576.789876804,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":576.868905695,"data":"[NbConvertApp] Writing 10033 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":579.44744128,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":579.970449257,"data":"[NbConvertApp] Writing 293397 bytes to __results__.html\n"}
+]

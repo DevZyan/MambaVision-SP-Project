@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.pth
+*.pth.tar
+*.pt
+data/
+build/
+.venv/
+.env
+.DS_Store
+# upstream clone, see README
+MambaVision/

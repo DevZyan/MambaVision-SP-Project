@@ -1,0 +1,2 @@
+model,split,filter,setting,n,top1,top5,ci95,amp,seconds
+mamba_vision_T,full,none,none,50000,82.242,96.146,0.335,False,856.5

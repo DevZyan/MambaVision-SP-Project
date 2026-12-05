@@ -1,0 +1,16 @@
+{
+  "id": "desaiaarjav/mambavision-sp-04-ablation",
+  "title": "mambavision-sp-04-ablation",
+  "code_file": "04_ablation.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "tusonggao/imagenet-validation-dataset",
+    "desaiaarjav/mambavision-sp-src"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "desaiaarjav/mambavision-sp-03-ssm-analysis",
+  "title": "mambavision-sp-03-ssm-analysis",
+  "code_file": "03_ssm_analysis.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "tusonggao/imagenet-validation-dataset",
+    "desaiaarjav/mambavision-sp-src"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

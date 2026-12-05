@@ -1,0 +1,16 @@
+{
+  "id": "desaiaarjav/mambavision-sp-01-reproduce",
+  "title": "mambavision-sp-01-reproduce",
+  "code_file": "01_reproduce.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "tusonggao/imagenet-validation-dataset",
+    "desaiaarjav/mambavision-sp-src"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

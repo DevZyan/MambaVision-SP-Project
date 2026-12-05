@@ -1,0 +1,107 @@
+[{"stream_name":"stderr","time":7.630683763,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.630738589,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.560881366,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.560908357,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.560913419,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.560917651,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.154994771,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.155022942,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.155028129,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.155032602,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.828961429,"data":"2.11.0+cu130 Tesla T4\n"}
+,{"stream_name":"stdout","time":17.086762702,"data":"['data.py', 'eval.py', 'filters.py', 'ssm_analysis.py', 'ssm_ref.py', 'ssm_report.py']\n"}
+,{"stream_name":"stdout","time":22.191974229,"data":"Successfully installed einops-0.8.1 tensorboardX-2.6.5 timm-1.0.15\r\n"}
+,{"stream_name":"stdout","time":23.300251098,"data":"Successfully installed mambavision-1.2.0\r\n"}
+,{"stream_name":"stdout","time":23.835681565,"data":"pure-PyTorch reference scan\n"}
+,{"stream_name":"stderr","time":32.105101631,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":32.105136776,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":32.105143675,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":32.105148697,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":32.105152895,"data":"\n"}
+,{"stream_name":"stderr","time":32.105156565,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models\n"}
+,{"stream_name":"stderr","time":32.105160733,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.models\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":32.105164893,"data":"/usr/local/lib/python3.13/dist-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers\n"}
+,{"stream_name":"stderr","time":32.105169091,"data":"  warnings.warn(f\"Importing from {__name__} is deprecated, please import via timm.layers\", FutureWarning)\n"}
+,{"stream_name":"stderr","time":32.69978947,"data":"\r  0%|          | 0.00/364M [00:00\u003c?, ?B/s]\n"}
+,{"stream_name":"stderr","time":33.342648649,"data":"\r  0%|          | 0.00/364M [00:00\u003c?, ?B/s]\r  0%|          | 128k/364M [00:00\u003c31:05, 205kB/s]\n"}
+,{"stream_name":"stderr","time":33.442517715,"data":"\r  0%|          | 128k/364M [00:00\u003c31:05, 205kB/s]\r  4%|▎         | 13.5M/364M [00:00\u003c00:14, 25.7MB/s]\n"}
+,{"stream_name":"stderr","time":33.543722232,"data":"\r  4%|▎         | 13.5M/364M [00:00\u003c00:14, 25.7MB/s]\r  7%|▋         | 27.1M/364M [00:00\u003c00:07, 49.8MB/s]\n"}
+,{"stream_name":"stderr","time":33.642949614,"data":"\r  7%|▋         | 27.1M/364M [00:00\u003c00:07, 49.8MB/s]\r 12%|█▏        | 42.4M/364M [00:00\u003c00:04, 74.8MB/s]\n"}
+,{"stream_name":"stderr","time":33.743124424,"data":"\r 12%|█▏        | 42.4M/364M [00:00\u003c00:04, 74.8MB/s]\r 15%|█▌        | 56.0M/364M [00:01\u003c00:03, 91.5MB/s]\n"}
+,{"stream_name":"stderr","time":33.843654519,"data":"\r 15%|█▌        | 56.0M/364M [00:01\u003c00:03, 91.5MB/s]\r 19%|█▉        | 70.1M/364M [00:01\u003c00:02, 106MB/s] \n"}
+,{"stream_name":"stderr","time":33.94409826,"data":"\r 19%|█▉        | 70.1M/364M [00:01\u003c00:02, 106MB/s] \r 23%|██▎       | 83.9M/364M [00:01\u003c00:02, 116MB/s]\n"}
+,{"stream_name":"stderr","time":34.044386129,"data":"\r 23%|██▎       | 83.9M/364M [00:01\u003c00:02, 116MB/s]\r 27%|██▋       | 98.2M/364M [00:01\u003c00:02, 126MB/s]\n"}
+,{"stream_name":"stderr","time":34.144649645,"data":"\r 27%|██▋       | 98.2M/364M [00:01\u003c00:02, 126MB/s]\r 31%|███       | 114M/364M [00:01\u003c00:01, 135MB/s] \n"}
+,{"stream_name":"stderr","time":34.259181889,"data":"\r 31%|███       | 114M/364M [00:01\u003c00:01, 135MB/s] \r 35%|███▌      | 128M/364M [00:01\u003c00:01, 134MB/s]\n"}
+,{"stream_name":"stderr","time":34.359454336,"data":"\r 35%|███▌      | 128M/364M [00:01\u003c00:01, 134MB/s]\r 39%|███▉      | 142M/364M [00:01\u003c00:01, 139MB/s]\n"}
+,{"stream_name":"stderr","time":34.634918826,"data":"\r 39%|███▉      | 142M/364M [00:01\u003c00:01, 139MB/s]\r 43%|████▎     | 156M/364M [00:01\u003c00:02, 93.9MB/s]\n"}
+,{"stream_name":"stderr","time":34.736358281,"data":"\r 43%|████▎     | 156M/364M [00:01\u003c00:02, 93.9MB/s]\r 46%|████▌     | 168M/364M [00:02\u003c00:02, 99.3MB/s]\n"}
+,{"stream_name":"stderr","time":34.837308474,"data":"\r 46%|████▌     | 168M/364M [00:02\u003c00:02, 99.3MB/s]\r 50%|█████     | 182M/364M [00:02\u003c00:01, 111MB/s] \n"}
+,{"stream_name":"stderr","time":34.939796609,"data":"\r 50%|█████     | 182M/364M [00:02\u003c00:01, 111MB/s] \r 54%|█████▍    | 197M/364M [00:02\u003c00:01, 122MB/s]\n"}
+,{"stream_name":"stderr","time":35.040166882,"data":"\r 54%|█████▍    | 197M/364M [00:02\u003c00:01, 122MB/s]\r 58%|█████▊    | 212M/364M [00:02\u003c00:01, 130MB/s]\n"}
+,{"stream_name":"stderr","time":35.1405724,"data":"\r 58%|█████▊    | 212M/364M [00:02\u003c00:01, 130MB/s]\r 62%|██████▏   | 226M/364M [00:02\u003c00:01, 135MB/s]\n"}
+,{"stream_name":"stderr","time":35.240481947,"data":"\r 62%|██████▏   | 226M/364M [00:02\u003c00:01, 135MB/s]\r 66%|██████▌   | 241M/364M [00:02\u003c00:00, 142MB/s]\n"}
+,{"stream_name":"stderr","time":35.341406486,"data":"\r 66%|██████▌   | 241M/364M [00:02\u003c00:00, 142MB/s]\r 70%|███████   | 256M/364M [00:02\u003c00:00, 145MB/s]\n"}
+,{"stream_name":"stderr","time":35.440943245,"data":"\r 70%|███████   | 256M/364M [00:02\u003c00:00, 145MB/s]\r 75%|███████▍  | 272M/364M [00:02\u003c00:00, 150MB/s]\n"}
+,{"stream_name":"stderr","time":35.546059874,"data":"\r 75%|███████▍  | 272M/364M [00:02\u003c00:00, 150MB/s]\r 79%|███████▊  | 286M/364M [00:02\u003c00:00, 150MB/s]\n"}
+,{"stream_name":"stderr","time":35.646278281,"data":"\r 79%|███████▊  | 286M/364M [00:02\u003c00:00, 150MB/s]\r 83%|████████▎ | 302M/364M [00:02\u003c00:00, 156MB/s]\n"}
+,{"stream_name":"stderr","time":35.746294519,"data":"\r 83%|████████▎ | 302M/364M [00:02\u003c00:00, 156MB/s]\r 88%|████████▊ | 319M/364M [00:03\u003c00:00, 161MB/s]\n"}
+,{"stream_name":"stderr","time":35.84714268,"data":"\r 88%|████████▊ | 319M/364M [00:03\u003c00:00, 161MB/s]\r 92%|█████████▏| 334M/364M [00:03\u003c00:00, 161MB/s]\n"}
+,{"stream_name":"stderr","time":35.991309964,"data":"\r 92%|█████████▏| 334M/364M [00:03\u003c00:00, 161MB/s]\r 96%|█████████▌| 350M/364M [00:03\u003c00:00, 142MB/s]\n"}
+,{"stream_name":"stderr","time":36.094088068,"data":"\r 96%|█████████▌| 350M/364M [00:03\u003c00:00, 142MB/s]\r100%|██████████| 364M/364M [00:03\u003c00:00, 143MB/s]\n"}
+,{"stream_name":"stderr","time":36.094918973,"data":"\r100%|██████████| 364M/364M [00:03\u003c00:00, 143MB/s]\r100%|██████████| 364M/364M [00:03\u003c00:00, 112MB/s]\n"}
+,{"stream_name":"stderr","time":36.19200487,"data":"\r100%|██████████| 364M/364M [00:03\u003c00:00, 112MB/s]\n"}
+,{"stream_name":"stderr","time":36.192032632,"data":"\n"}
+,{"stream_name":"stderr","time":36.192037519,"data":"\n"}
+,{"stream_name":"stdout","time":36.771718206,"data":"['levels.2.blocks.0.mixer', 'levels.2.blocks.1.mixer', 'levels.2.blocks.2.mixer', 'levels.2.blocks.3.mixer', 'levels.3.blocks.0.mixer', 'levels.3.blocks.1.mixer']\n"}
+,{"stream_name":"stdout","time":73.193458713,"data":"torch.Size([250, 3, 224, 224]) torch.Size([250]) pixel mean 0.4470842778682709\n"}
+,{"stream_name":"stdout","time":78.187949908,"data":"clean          top1 on 250 images: 78.0%\n"}
+,{"stream_name":"stdout","time":79.421824649,"data":"lowpass0.2     top1 on 250 images: 38.8%\n"}
+,{"stream_name":"stdout","time":80.319080654,"data":"highpass0.2    top1 on 250 images: 14.8%\n"}
+,{"stream_name":"stdout","time":81.056263422,"data":"noise0.25-0.5  top1 on 250 images: 60.0%\n"}
+,{"stream_name":"stdout","time":106.161321087,"data":"25 s\n"}
+,{"stream_name":"stdout","time":109.614703641,"data":"   layer             source  channels  dt_median  frac_channels_lowpass      dc  nyquist  nyq_over_dc  f_3db\n"}
+,{"stream_name":"stdout","time":109.614730433,"data":"0   S3.0               base       160      0.748                  0.975  11.351    4.408        0.388  0.079\n"}
+,{"stream_name":"stdout","time":109.614736278,"data":"1   S3.1               base       160      0.508                  0.844  11.685    4.861        0.416  0.083\n"}
+,{"stream_name":"stdout","time":109.614741361,"data":"2   S3.2               base       160      0.842                  0.925  12.893    5.909        0.458  0.102\n"}
+,{"stream_name":"stdout","time":109.614746166,"data":"3   S3.3               base       160      0.110                  0.931  11.129    3.785        0.340  0.020\n"}
+,{"stream_name":"stdout","time":109.614750809,"data":"4   S4.0               base       320      0.126                  0.997  10.010    1.975        0.197  0.020\n"}
+,{"stream_name":"stdout","time":109.614755518,"data":"5   S4.1               base       320      0.093                  0.744   7.017    2.435        0.347  0.016\n"}
+,{"stream_name":"stdout","time":109.614760226,"data":"6   S3.0          eff:clean       160      0.707                  0.544   1.159    0.875        0.755    NaN\n"}
+,{"stream_name":"stdout","time":109.614796078,"data":"7   S3.1          eff:clean       160      0.544                  0.725   1.125    0.567        0.504  0.074\n"}
+,{"stream_name":"stdout","time":109.614801064,"data":"8   S3.2          eff:clean       160      0.710                  0.556   1.274    0.685        0.538  0.021\n"}
+,{"stream_name":"stdout","time":109.614805281,"data":"9   S3.3          eff:clean       160      0.095                  0.612   1.442    0.775        0.537  0.011\n"}
+,{"stream_name":"stdout","time":109.614809667,"data":"10  S4.0          eff:clean       320      0.093                  0.972   5.834    1.138        0.195  0.021\n"}
+,{"stream_name":"stdout","time":109.614813867,"data":"11  S4.1          eff:clean       320      0.036                  0.975   8.257    2.550        0.309  0.011\n"}
+,{"stream_name":"stdout","time":109.614817671,"data":"12  S3.0     eff:lowpass0.2       160      0.726                  0.550   1.293    1.057        0.817    NaN\n"}
+,{"stream_name":"stdout","time":109.61482146,"data":"13  S3.1     eff:lowpass0.2       160      0.495                  0.719   1.367    0.684        0.501  0.074\n"}
+,{"stream_name":"stdout","time":109.614825261,"data":"14  S3.2     eff:lowpass0.2       160      0.625                  0.638   1.433    0.790        0.551  0.043\n"}
+,{"stream_name":"stdout","time":109.614829062,"data":"15  S3.3     eff:lowpass0.2       160      0.084                  0.600   1.397    0.920        0.659  0.011\n"}
+,{"stream_name":"stdout","time":109.614833521,"data":"16  S4.0     eff:lowpass0.2       320      0.085                  0.975   6.030    1.137        0.189  0.021\n"}
+,{"stream_name":"stdout","time":109.614856124,"data":"17  S4.1     eff:lowpass0.2       320      0.033                  0.962   8.199    2.548        0.311  0.011\n"}
+,{"stream_name":"stdout","time":109.614860786,"data":"18  S3.0    eff:highpass0.2       160      0.746                  0.550   1.260    1.019        0.808    NaN\n"}
+,{"stream_name":"stdout","time":109.614865312,"data":"19  S3.1    eff:highpass0.2       160      0.560                  0.719   1.254    0.607        0.484  0.074\n"}
+,{"stream_name":"stdout","time":109.614869856,"data":"20  S3.2    eff:highpass0.2       160      0.631                  0.562   1.313    0.727        0.554  0.032\n"}
+,{"stream_name":"stdout","time":109.614874664,"data":"21  S3.3    eff:highpass0.2       160      0.083                  0.638   1.518    0.786        0.517  0.011\n"}
+,{"stream_name":"stdout","time":109.614879277,"data":"22  S4.0    eff:highpass0.2       320      0.079                  0.975   6.107    1.131        0.185  0.021\n"}
+,{"stream_name":"stdout","time":109.614883159,"data":"23  S4.1    eff:highpass0.2       320      0.034                  0.962   9.073    2.551        0.281  0.011\n"}
+,{"stream_name":"stdout","time":109.61488697,"data":"24  S3.0  eff:noise0.25-0.5       160      0.766                  0.544   1.421    1.197        0.843    NaN\n"}
+,{"stream_name":"stdout","time":109.614890828,"data":"25  S3.1  eff:noise0.25-0.5       160      0.525                  0.738   1.516    0.717        0.473  0.074\n"}
+,{"stream_name":"stdout","time":109.61489463,"data":"26  S3.2  eff:noise0.25-0.5       160      0.645                  0.638   1.459    0.796        0.545  0.043\n"}
+,{"stream_name":"stdout","time":109.614899632,"data":"27  S3.3  eff:noise0.25-0.5       160      0.083                  0.638   1.505    0.816        0.542  0.011\n"}
+,{"stream_name":"stdout","time":109.614904444,"data":"28  S4.0  eff:noise0.25-0.5       320      0.086                  0.975   6.134    1.134        0.185  0.021\n"}
+,{"stream_name":"stdout","time":109.614908902,"data":"29  S4.1  eff:noise0.25-0.5       320      0.032                  0.969   8.628    2.549        0.295  0.011\n"}
+,{"stream_name":"stderr","time":114.975797702,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":114.97582544,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":115.129999965,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":115.13002429,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":115.898618662,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":115.988925826,"data":"[NbConvertApp] Writing 691805 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":118.503772695,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":119.031487202,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":119.031514647,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":119.03178928,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":119.032084465,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":119.032322024,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":119.032568418,"data":"[NbConvertApp] Writing 302681 bytes to __results__.html\n"}
+]

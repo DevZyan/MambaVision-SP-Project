@@ -1,0 +1,2 @@
+model,split,filter,setting,n,top1,top5,ci95,amp,seconds
+convnext_tiny.fb_in1k,full,none,none,50000,82.052,95.86,0.336,False,485.9
