@@ -245,7 +245,7 @@ All four experiments ran as Kaggle notebooks (T4 GPUs, internet on).
 | :--- | :--- | :--- |
 | Nayan Pal | 24AI10039 | [@DevZyan](https://github.com/DevZyan) |
 | Aditya Shashikant Arakharao | 24AI10009 | [@CodexQuasar](https://github.com/CodexQuasar) |
-| Aarjav Desai | 24AI10022 | |
+| Aarjav Desai | 24AI10022 | [@aarjavasmi](https://github.com/aarjavasmi) |
 
 - **Slides:** [`report/MambaVision_SP_presentation.pptx`](report/MambaVision_SP_presentation.pptx) (17 slides)
 - **Lab notes:** [`report/notes.md`](report/notes.md): findings, bugs and caveats, phase by phase
