@@ -12,6 +12,7 @@ ConvNeXt-T, and open up its six state-space layers to measure them as filters.
 <img src="https://img.shields.io/badge/model-MambaVision--T-6E40C9" alt="MambaVision-T">
 <img src="https://img.shields.io/badge/data-ImageNet--1K%20val-1F6FEB" alt="ImageNet-1K val">
 <img src="https://img.shields.io/badge/tests-36%20passing-2EA043" alt="36 tests passing">
+<img src="https://img.shields.io/badge/license-MIT-yellow" alt="MIT license">
 
 <br><br>
 
@@ -269,7 +270,7 @@ All four experiments ran as Kaggle notebooks (T4 GPUs, internet on).
 2. A. Gu, T. Dao, "Mamba: Linear-Time Sequence Modeling with Selective State Spaces," 2023. [arXiv:2312.00752](https://arxiv.org/abs/2312.00752)
 3. Z. Liu et al., "A ConvNet for the 2020s," CVPR, 2022. [arXiv:2201.03545](https://arxiv.org/abs/2201.03545) — the ConvNeXt-T baseline.
 
-MambaVision code and checkpoints are by NVIDIA, under the NVIDIA Source Code License-NC (see
+Our code is under the [MIT License](LICENSE). MambaVision code and checkpoints are by NVIDIA, under the NVIDIA Source Code License-NC (see
 [NVlabs/MambaVision](https://github.com/NVlabs/MambaVision)); this repo does not include them. ConvNeXt-T weights
 come from [timm](https://github.com/huggingface/pytorch-image-models). Experiments ran on
 [Kaggle Notebooks](https://www.kaggle.com/docs/notebooks).
